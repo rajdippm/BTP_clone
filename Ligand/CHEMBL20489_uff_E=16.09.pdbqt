@@ -1,0 +1,34 @@
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK       I    between atoms: N_1  and  C_2 
+REMARK       I    between atoms: C_2  and  N_3 
+REMARK    1  A    between atoms: N_3  and  C_4 
+REMARK    2  A    between atoms: C_4  and  C_5 
+REMARK    3  A    between atoms: C_5  and  C_6 
+REMARK    4  A    between atoms: C_6  and  O_7 
+ROOT
+HETATM    1  N   UNK N   1      -6.110  -0.476  -0.000  0.00  0.00    -0.235 N 
+HETATM    2  C   UNK N   1      -4.943   0.314  -0.000  0.00  0.00     0.665 C 
+HETATM    3  N   UNK N   1      -3.667  -0.305   0.000  0.00  0.00    -0.227 N 
+HETATM    4  N   UNK N   1      -5.045   1.596   0.000  0.00  0.00    -0.235 N 
+ATOM      5  HN  UNK N   1      -5.965   2.035   0.000  1.00  0.00     0.174 HD
+HETATM    6  H   UNK N   1      -6.995  -0.047  -0.000  0.00  0.00     0.174 HD
+HETATM    7  H   UNK N   1      -6.039  -1.458  -0.000  0.00  0.00     0.174 HD
+HETATM    8  H   UNK N   1      -3.601  -1.287  -0.000  0.00  0.00     0.177 HD
+HETATM    9  H   UNK N   1      -4.234   2.154   0.000  0.00  0.00     0.174 HD
+ENDROOT
+BRANCH   3  10
+HETATM   10  C   UNK N   1      -2.468   0.489   0.000  0.00  0.00     0.148 C 
+BRANCH  10  11
+HETATM   11  C   UNK N   1      -1.227  -0.387   0.000  0.00  0.00     0.130 C 
+BRANCH  11  12
+HETATM   12  C   UNK N   1       0.023   0.448  -0.000  0.00  0.00     0.140 C 
+HETATM   13  O   UNK N   1      -0.036   1.669   0.000  0.00  0.00    -0.650 OA
+BRANCH  12  14
+HETATM   14  O   UNK N   1       1.225  -0.156  -0.000  0.00  0.00    -0.776 OA
+HETATM   15  H   UNK N   1       1.279  -1.091  -0.000  0.00  0.00     0.167 HD
+ENDBRANCH  12  14
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   3  10
+TORSDOF 4

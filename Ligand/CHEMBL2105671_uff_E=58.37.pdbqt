@@ -1,0 +1,44 @@
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2 
+REMARK    2  A    between atoms: C_2  and  C_3 
+REMARK    3  A    between atoms: C_3  and  C_4 
+REMARK    4  A    between atoms: C_3  and  O_9 
+REMARK    5  A    between atoms: C_4  and  C_5 
+REMARK    6  A    between atoms: C_4  and  O_10 
+REMARK    7  A    between atoms: C_5  and  O_6 
+REMARK    8  A    between atoms: C_11  and  O_16 
+REMARK    9  A    between atoms: C_12  and  C_19 
+REMARK   10  A    between atoms: C_14  and  O_18 
+REMARK   11  A    between atoms: O_20  and  C_19 
+ROOT
+HETATM    1  C   UNK N   1      11.592 -10.971   0.415  0.00  0.00     0.254 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C   UNK N   1      10.159 -10.713   0.037  0.00  0.00     0.172 C 
+HETATM    3  O   UNK N   1       9.690  -9.596   0.142  0.00  0.00    -0.648 OA
+BRANCH   2   4
+HETATM    4  O   UNK N   1       9.383 -11.726  -0.405  0.00  0.00    -0.774 OA
+HETATM    5  H   UNK N   1       8.506 -11.612  -0.711  0.00  0.00     0.167 HD
+ENDBRANCH   2   4
+ENDBRANCH   1   2
+BRANCH   1   6
+HETATM    6  C   UNK N   1      12.549 -10.103  -0.416  0.00  0.00     0.254 C 
+BRANCH   6   7
+HETATM    7  C   UNK N   1      13.993 -10.372  -0.081  0.00  0.00     0.172 C 
+HETATM    8  O   UNK N   1      14.456 -11.489  -0.213  0.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O   UNK N   1      14.792  -9.365   0.334  0.00  0.00    -0.774 OA
+HETATM   10  H   UNK N   1      15.674  -9.496   0.622  0.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   6  11
+HETATM   11  O   UNK N   1      12.267  -8.750  -0.210  0.00  0.00    -0.382 OA
+HETATM   12  H   UNK N   1      12.982  -8.110  -0.066  0.00  0.00     0.210 HD
+ENDBRANCH   6  11
+ENDBRANCH   1   6
+BRANCH   1  13
+HETATM   13  O   UNK N   1      11.882 -12.325   0.228  0.00  0.00    -0.382 OA
+HETATM   14  H   UNK N   1      11.169 -12.969   0.098  0.00  0.00     0.210 HD
+ENDBRANCH   1  13
+TORSDOF 11

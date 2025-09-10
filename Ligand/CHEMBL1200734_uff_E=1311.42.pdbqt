@@ -1,0 +1,23 @@
+REMARK  16 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: Ca_1  and  Ca_1 
+REMARK    2  A    between atoms: N_3  and  S_2 
+REMARK    3  A    between atoms: C_11  and  S_2 
+REMARK    4  A    between atoms: C_6  and  N_3 
+REMARK    5  A    between atoms: C_17  and  N_3 
+REMARK    6  A    between atoms: P_4  and  O_8 
+REMARK    7  A    between atoms: C_5  and  C_6 
+REMARK    8  A    between atoms: C_5  and  O_8 
+REMARK    9  A    between atoms: C_9  and  C_5 
+REMARK       I    between atoms: C_7  and  N_10 
+REMARK   10  A    between atoms: O_18  and  C_7 
+REMARK   11  A    between atoms: N_10  and  C_9 
+REMARK   12  A    between atoms: C_9  and  C_20 
+REMARK   13  A    between atoms: C_32  and  C_17 
+REMARK   14  A    between atoms: C_29  and  O_18 
+REMARK   15  A    between atoms: C_26  and  C_20 
+REMARK   16  A    between atoms: N_25  and  C_24 
+ROOT
+HETATM    1 Ca   UNK N   1      -4.014 -12.280   1.827  0.00  0.00     0.000 Ca
+ENDROOT
+TORSDOF 16

@@ -1,0 +1,26 @@
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  O_5 
+REMARK    2  A    between atoms: C_32  and  C_13 
+REMARK       I    between atoms: C_16  and  N_22 
+REMARK    3  A    between atoms: C_20  and  O_36 
+REMARK    4  A    between atoms: C_21  and  N_22 
+REMARK    5  A    between atoms: C_24  and  N_27 
+REMARK    6  A    between atoms: C_25  and  N_29 
+REMARK    7  A    between atoms: N_27  and  C_38 
+REMARK       I    between atoms: N_29  and  C_43 
+REMARK    8  A    between atoms: N_30  and  C_33 
+REMARK    9  A    between atoms: C_38  and  C_39 
+REMARK   10  A    between atoms: C_39  and  N_40 
+REMARK   11  A    between atoms: C_43  and  C_45 
+ROOT
+HETATM    1  O   UNK N   1       6.577  -1.253   0.611  0.00  0.00    -0.602 OA
+HETATM    2  S   UNK N   1       6.961  -1.813  -0.764  0.00  0.00     0.090 S 
+HETATM    3  O   UNK N   1       7.467  -3.205  -0.360  0.00  0.00    -0.602 OA
+HETATM    4  C   UNK N   1       5.615  -2.855  -0.138  0.00  0.00     0.178 C 
+ENDROOT
+BRANCH   2   5
+HETATM    5  O   UNK N   1       8.499  -1.494  -0.076  0.00  0.00    -0.296 OA
+HETATM    6  H   UNK N   1       9.090  -2.157   0.313  0.00  0.00     0.232 HD
+ENDBRANCH   2   5
+TORSDOF 11

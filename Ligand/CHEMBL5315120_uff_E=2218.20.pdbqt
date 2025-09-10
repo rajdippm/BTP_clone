@@ -1,0 +1,51 @@
+REMARK WARNING: 32 MAX_TORS EXCEEDED!!!
+REMARK  38 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_6  and  S_8 
+REMARK    2  A    between atoms: C_7  and  O_11 
+REMARK    3  A    between atoms: C_10  and  O_11 
+REMARK    4  A    between atoms: C_10  and  C_13 
+REMARK       I    between atoms: N_12  and  C_13 
+REMARK    5  A    between atoms: N_12  and  C_16 
+REMARK    6  A    between atoms: C_15  and  C_16 
+REMARK       I    between atoms: C_15  and  N_25 
+REMARK    7  A    between atoms: C_16  and  C_20 
+REMARK    8  A    between atoms: C_17  and  O_29 
+REMARK    9  A    between atoms: C_24  and  C_23 
+REMARK   10  A    between atoms: C_24  and  N_25 
+REMARK   11  A    between atoms: C_24  and  C_28 
+REMARK   12  A    between atoms: O_27  and  C_28 
+REMARK   13  A    between atoms: C_34  and  C_40 
+REMARK   14  A    between atoms: C_34  and  C_44 
+REMARK   15  A    between atoms: N_36  and  C_37 
+REMARK   16  A    between atoms: C_40  and  C_41 
+REMARK   17  A    between atoms: C_41  and  C_42 
+REMARK   18  A    between atoms: C_44  and  C_45 
+REMARK   19  A    between atoms: C_45  and  C_46 
+REMARK   20  A    between atoms: C_57  and  S_59 
+REMARK   21  A    between atoms: C_58  and  O_62 
+REMARK   22  A    between atoms: C_61  and  O_62 
+REMARK   23  A    between atoms: C_61  and  C_64 
+REMARK       I    between atoms: N_63  and  C_64 
+REMARK   24  A    between atoms: N_63  and  C_67 
+REMARK   25  A    between atoms: C_66  and  C_67 
+REMARK       I    between atoms: C_66  and  N_76 
+REMARK   26  A    between atoms: C_67  and  C_71 
+REMARK   27  A    between atoms: C_68  and  O_80 
+REMARK   28  A    between atoms: C_75  and  C_74 
+REMARK   29  A    between atoms: C_75  and  N_76 
+REMARK   30  A    between atoms: C_75  and  C_79 
+REMARK   31  A    between atoms: O_78  and  C_79 
+REMARK   32  A    between atoms: C_85  and  C_91 
+REMARK   33  A    between atoms: C_85  and  C_95 
+REMARK   34  A    between atoms: N_87  and  C_88 
+REMARK   35  A    between atoms: C_91  and  C_92 
+REMARK   36  A    between atoms: C_92  and  C_93 
+REMARK   37  A    between atoms: C_95  and  C_96 
+REMARK   38  A    between atoms: C_96  and  C_97 
+ROOT
+HETATM    1  O   UNK N   1      11.259  -3.425  -0.261  0.00  0.00    -0.411 OA
+HETATM    2  H   UNK N   1      12.229  -3.425  -0.261  0.00  0.00     0.205 HD
+HETATM    3  H   UNK N   1      10.774  -2.585  -0.261  0.00  0.00     0.205 HD
+ENDROOT
+TORSDOF 38

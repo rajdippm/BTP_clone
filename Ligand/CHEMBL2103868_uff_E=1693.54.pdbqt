@@ -1,0 +1,45 @@
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2 
+REMARK    2  A    between atoms: C_1  and  O_7 
+REMARK    3  A    between atoms: C_2  and  C_3 
+REMARK    4  A    between atoms: C_3  and  C_4 
+REMARK    5  A    between atoms: C_3  and  O_9 
+REMARK    6  A    between atoms: C_4  and  O_5 
+REMARK    7  A    between atoms: C_12  and  O_21 
+REMARK    8  A    between atoms: C_13  and  O_22 
+REMARK    9  A    between atoms: C_16  and  O_23 
+REMARK   10  A    between atoms: O_23  and  C_24 
+REMARK   11  A    between atoms: C_28  and  N_30 
+REMARK       I    between atoms: N_30  and  C_31 
+REMARK   12  A    between atoms: C_31  and  C_33 
+REMARK   13  A    between atoms: C_33  and  C_36 
+REMARK       I    between atoms: C_36  and  N_37 
+REMARK   14  A    between atoms: N_37  and  C_39 
+ROOT
+HETATM    1  C   UNK N   1       1.697  -6.842   0.363  0.00  0.00     0.225 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  C   UNK N   1       0.565  -6.344  -0.529  0.00  0.00     0.152 C 
+BRANCH   2   3
+HETATM    3  C   UNK N   1      -0.757  -6.925  -0.126  0.00  0.00     0.142 C 
+HETATM    4  O   UNK N   1      -0.903  -8.135  -0.052  0.00  0.00    -0.650 OA
+BRANCH   3   5
+HETATM    5  O   UNK N   1      -1.797  -6.110   0.128  0.00  0.00    -0.776 OA
+HETATM    6  H   UNK N   1      -1.667  -5.199   0.305  0.00  0.00     0.167 HD
+ENDBRANCH   3   5
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C   UNK N   1       2.930  -6.012   0.161  0.00  0.00     0.170 C 
+HETATM    8  O   UNK N   1       2.918  -4.827   0.445  0.00  0.00    -0.648 OA
+BRANCH   7   9
+HETATM    9  O   UNK N   1       4.063  -6.572  -0.308  0.00  0.00    -0.774 OA
+HETATM   10  H   UNK N   1       4.120  -7.448  -0.635  0.00  0.00     0.167 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   1  11
+HETATM   11  O   UNK N   1       1.965  -8.181   0.067  0.00  0.00    -0.384 OA
+HETATM   12  H   UNK N   1       1.253  -8.807  -0.139  0.00  0.00     0.210 HD
+ENDBRANCH   1  11
+TORSDOF 14

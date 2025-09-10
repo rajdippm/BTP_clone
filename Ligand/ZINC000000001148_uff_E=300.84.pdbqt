@@ -1,0 +1,35 @@
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N_2  and  C_4 
+REMARK    2  A    between atoms: C_4  and  C_5 
+REMARK    3  A    between atoms: C_5  and  C_6 
+ROOT
+HETATM    1  C   UNK N   1       1.334  -0.437  -0.377  0.00  0.00    -0.012 C 
+HETATM    2  C   UNK N   1       0.007  -0.141  -0.284  0.00  0.00    -0.016 C 
+HETATM    3  C   UNK N   1      -0.898  -1.358  -0.253  0.00  0.00    -0.017 A 
+HETATM    4  C   UNK N   1      -0.356  -2.602  -0.656  0.00  0.00     0.013 A 
+HETATM    5  C   UNK N   1      -1.122  -3.767  -0.666  0.00  0.00     0.001 A 
+HETATM    6  C   UNK N   1      -2.454  -3.723  -0.268  0.00  0.00     0.001 A 
+HETATM    7  C   UNK N   1      -3.008  -2.518   0.158  0.00  0.00     0.010 A 
+HETATM    8  C   UNK N   1      -2.245  -1.344   0.168  0.00  0.00    -0.023 A 
+HETATM    9  C   UNK N   1      -2.871  -0.132   0.712  0.00  0.00     0.215 C 
+HETATM   10  O   UNK N   1      -2.878   0.863  -0.217  0.00  0.00    -0.346 OA
+HETATM   11  C   UNK N   1      -1.854   1.725  -0.315  0.00  0.00     0.080 A 
+HETATM   12  C   UNK N   1      -2.184   3.083  -0.432  0.00  0.00     0.037 A 
+HETATM   13  C   UNK N   1      -1.200   4.062  -0.510  0.00  0.00     0.003 A 
+HETATM   14  C   UNK N   1       0.136   3.694  -0.477  0.00  0.00     0.001 A 
+HETATM   15  C   UNK N   1       0.479   2.348  -0.383  0.00  0.00     0.015 A 
+HETATM   16  C   UNK N   1      -0.482   1.319  -0.301  0.00  0.00     0.008 A 
+ENDROOT
+BRANCH   1  17
+HETATM   17  C   UNK N   1       2.493   0.504  -0.501  0.00  0.00     0.058 C 
+BRANCH  17  18
+HETATM   18  C   UNK N   1       3.324   0.533   0.776  0.00  0.00     0.275 C 
+BRANCH  18  19
+HETATM   19  N   UNK N   1       4.019  -0.728   0.999  0.00  0.00     0.080 N 
+HETATM   20  C   UNK N   1       4.717  -0.597   2.265  0.00  0.00     0.309 C 
+HETATM   21  C   UNK N   1       5.044  -0.882  -0.023  0.00  0.00     0.309 C 
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH   1  17
+TORSDOF 3

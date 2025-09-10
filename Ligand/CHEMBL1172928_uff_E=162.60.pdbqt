@@ -1,0 +1,30 @@
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_6  and  C_7 
+REMARK    2  A    between atoms: C_7  and  O_14 
+ROOT
+HETATM    1  C   UNK N   1      -9.822 -20.907  -0.312  0.00  0.00     0.211 C 
+HETATM    2  C   UNK N   1      -8.593 -21.759  -0.711  0.00  0.00     0.141 C 
+HETATM    3  N   UNK N   1      -7.456 -20.880  -1.033  0.00  0.00    -0.402 N 
+HETATM    4  C   UNK N   1      -7.198 -19.855  -0.005  0.00  0.00     0.040 C 
+HETATM    5  C   UNK N   1      -8.500 -19.198   0.476  0.00  0.00     0.201 C 
+HETATM    6  O   UNK N   1      -9.475 -20.155   0.839  0.00  0.00    -0.347 OA
+HETATM    7  C   UNK N   1      -8.187 -22.779   0.352  0.00  0.00     0.038 C 
+HETATM    8  C   UNK N   1      -6.337 -18.772  -0.620  0.00  0.00     0.040 C 
+HETATM    9  C   UNK N   1      -6.432 -20.444   1.168  0.00  0.00     0.040 C 
+HETATM   10  H   UNK N   1      -6.902 -20.972  -1.885  0.00  0.00     0.154 HD
+ENDROOT
+BRANCH   1  11
+HETATM   11  C   UNK N   1     -11.081 -21.709  -0.028  0.00  0.00     0.007 A 
+HETATM   12  C   UNK N   1     -12.255 -21.023   0.325  0.00  0.00     0.013 A 
+HETATM   13  C   UNK N   1     -13.446 -21.719   0.545  0.00  0.00     0.002 A 
+HETATM   14  C   UNK N   1     -13.479 -23.108   0.412  0.00  0.00     0.024 A 
+HETATM   15  C   UNK N   1     -12.319 -23.803   0.062  0.00  0.00     0.034 A 
+HETATM   16  C   UNK N   1     -11.126 -23.107  -0.162  0.00  0.00     0.036 A 
+HETATM   17 Cl   UNK N   1     -12.361 -25.544  -0.106  0.00  0.00    -0.084 Cl
+ENDBRANCH   1  11
+BRANCH   1  18
+HETATM   18  O   UNK N   1     -10.139 -20.054  -1.382  0.00  0.00    -0.360 OA
+HETATM   19  H   UNK N   1      -9.739 -19.570  -2.121  0.00  0.00     0.213 HD
+ENDBRANCH   1  18
+TORSDOF 2

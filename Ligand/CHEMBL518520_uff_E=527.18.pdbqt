@@ -1,0 +1,16 @@
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: K_1  and  K_1 
+REMARK    2  A    between atoms: C_17  and  C_2 
+REMARK    3  A    between atoms: O_20  and  C_3 
+REMARK    4  A    between atoms: C_14  and  C_4 
+REMARK    5  A    between atoms: C_9  and  C_13 
+REMARK       I    between atoms: C_13  and  N_18 
+REMARK    6  A    between atoms: N_18  and  C_14 
+REMARK       I    between atoms: N_22  and  C_17 
+REMARK    7  A    between atoms: C_27  and  N_22 
+REMARK    8  A    between atoms: C_29  and  C_27 
+ROOT
+HETATM    1  K   UNK N   1      -0.375   5.146  -1.654  0.00  0.00     0.000 K 
+ENDROOT
+TORSDOF 8

@@ -1,0 +1,16 @@
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+ROOT
+HETATM    1  C   UNK N   1      -2.305  -0.132  -0.574  0.00  0.00     0.016 C 
+HETATM    2  C   UNK N   1      -1.015   0.041   0.233  0.00  0.00    -0.029 C 
+HETATM    3  C   UNK N   1      -1.335  -0.328   1.688  0.00  0.00     0.016 C 
+HETATM    4  C   UNK N   1      -0.377   1.441   0.089  0.00  0.00     0.001 C 
+HETATM    5  C   UNK N   1      -0.016   1.467  -1.411  0.00  0.00     0.007 C 
+HETATM    6  C   UNK N   1       0.370   0.006  -1.712  0.00  0.00     0.018 C 
+HETATM    7  C   UNK N   1       0.197  -0.681  -0.353  0.00  0.00     0.024 C 
+HETATM    8  C   UNK N   1       0.135  -2.199  -0.444  0.00  0.00     0.024 C 
+HETATM    9  C   UNK N   1       1.260  -0.127   0.535  0.00  0.00     0.136 C 
+HETATM   10  O   UNK N   1       2.113  -0.789   1.104  0.00  0.00    -0.297 OA
+HETATM   11  C   UNK N   1       0.973   1.301   0.844  0.00  0.00     0.084 C 
+ENDROOT
+TORSDOF 0
